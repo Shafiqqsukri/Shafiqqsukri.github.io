@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Shafiq Firdaus</title>
+  <meta name="description" content="Contact Mohammad Shafiq Firdaus about a software developer internship from October 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main class="container" id="top">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">Contact</span></li></ol></nav>
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Let's talk about an internship</h1>
+        <p class="lead">I'm looking for a software developer internship from October 2027, and I'm open to relocation, hybrid or remote. Email, WhatsApp or the form below all reach me.</p>
+        <div class="actions"><a class="btn btn-dark" href="public/resume/Resume_Shafiq_Firdaus.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Download resume (PDF)</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="details" aria-labelledby="c-title">
+      <div class="split">
+        <div>
+          <div class="sec-head"><h2 class="h2" id="c-title">Contact details</h2></div>
+          <div class="clist">
+            <div class="crow"><span class="well"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <div><small>Email</small><a href="mailto:mshafiqqsukri@gmail.com" id="email">mshafiqqsukri@gmail.com</a></div>
+              <button class="copy" type="button" id="copy" aria-live="polite"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+            <div class="crow"><span class="well"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <div><small>Phone / WhatsApp</small><a href="tel:+60132696757">+60 13-269 6757</a></div></div>
+            <div class="crow"><span class="well"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg></span>
+              <div><small>GitHub</small><a href="https://github.com/Shafiqqsukri" rel="noopener">github.com/Shafiqqsukri</a></div></div>
+            <div class="crow"><span class="well"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>
+              <div><small>Location</small><span>Malacca, Malaysia (GMT+8)</span></div></div>
+          </div>
+        </div>
+
+        <div class="form-panel" id="form-wrap">
+          <form id="form" novalidate>
+            <h3>Send a message</h3>
+            <fieldset>
+              <legend>What's it about?</legend>
+              <div class="reasons">
+                <label><input type="radio" name="reason" value="Internship" checked><span>Internship</span></label>
+                <label><input type="radio" name="reason" value="Freelance project"><span>Freelance project</span></label>
+                <label><input type="radio" name="reason" value="Just saying hi"><span>Just saying hi</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label class="flabel" for="f-name">Name</label>
+              <input id="f-name" name="name" autocomplete="name" aria-describedby="e-name">
+              <p class="err" id="e-name" hidden></p>
+            </div>
+            <div class="field">
+              <label class="flabel" for="f-email">Work email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email">
+              <p class="err" id="e-email" hidden></p>
+            </div>
+            <div class="field">
+              <label class="flabel" for="f-msg">Message</label>
+              <textarea id="f-msg" name="message" maxlength="500" aria-describedby="e-msg f-count"></textarea>
+              <p class="counter" id="f-count">0 / 500</p>
+              <p class="err" id="e-msg" hidden></p>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="sec-head"><h2 class="h2" id="faq-title">For recruiters</h2></div>
+      <div class="accordion" id="faq-list"></div>
+    </section>
+
+    <nav id="pager"></nav>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

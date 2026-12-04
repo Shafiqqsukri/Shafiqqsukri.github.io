@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work · Shafiq Firdaus</title>
+  <meta name="description" content="Industry experience at Anak2U Sdn. Bhd. and projects by Mohammad Shafiq Firdaus: mobile apps, full-stack systems, local AI and testing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="previews.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="work">
+  <header id="site-header"></header>
+
+  <main class="container" id="top">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">Work</span></li></ol></nav>
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Industry work and projects</h1>
+        <p class="lead">What I've shipped at Anak2U, and the coursework and personal projects behind it. Search by name or by stack, like “Flutter” or “React”.</p>
+      </div>
+      <div class="facts" id="work-facts"></div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="sec-head"><h2 class="h2" id="exp-title">Industry Experience</h2></div>
+      <div id="exp-list"></div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="sec-head">
+        <h2 class="h2" id="proj-title">Projects</h2>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="toolbar">
+        <label class="field-search">
+          <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="sr-only">Search projects by name, stack or description</span>
+          <input type="search" id="q" placeholder="Search projects" autocomplete="off">
+        </label>
+        <div class="segmented view" role="group" aria-label="View">
+          <button type="button" data-view="grid" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>Grid</button>
+          <button type="button" data-view="list" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg>List</button>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter projects by category"></div>
+      <div id="results"></div>
+    </section>
+
+    <nav id="pager"></nav>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+  <script src="previews.js"></script>
+  <script src="work.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Shafiq Firdaus</title>
+  <meta name="description" content="Personal details and interests of Mohammad Shafiq Firdaus, software development student at UTeM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="about">
+  <header id="site-header"></header>
+
+  <main class="container" id="top">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">About</span></li></ol></nav>
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Hi, I'm Shafiq</h1>
+        <p class="lead">Final-year software development student at UTeM. I build mobile apps, full-stack systems and local-AI tools, and I test them properly. Currently working on industry projects with Anak2U Sdn. Bhd.</p>
+
+        <div class="actions">
+          <a class="btn btn-dark" href="contact.html">Get in touch <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="btn btn-ghost" href="public/resume/Resume_Shafiq_Firdaus.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Download resume</a>
+        </div>
+      </div>
+      <!-- Portrait: public/images/projects/Shafiq_transparent.png (see about.js). The SF mark shows if it is missing. -->
+      <figure class="portrait" id="portrait"><span class="portrait-mark" aria-hidden="true">SF</span></figure>
+    </section>
+    <section class="section" id="details" aria-labelledby="details-title">
+      <div class="sec-head"><h2 class="h2" id="details-title">Personal details</h2></div>
+      <div class="split">
+        <dl class="details">
+          <div><dt>Full name</dt><dd>Mohammad Shafiq Firdaus bin Mohd Sukri</dd></div>
+          <div><dt>Studying</dt><dd>B.Comp.Sc. (Software Development), final year, UTeM</dd></div>
+          <div><dt>Faculty</dt><dd>Faculty of Information and Communication Technology (FTMK)</dd></div>
+          <div><dt>Based in</dt><dd>Malacca, Malaysia (GMT+8)</dd></div>
+          <div><dt>Languages</dt><dd>Bahasa Melayu, English</dd></div>
+          <div><dt>Looking for</dt><dd>Software developer internship from October 2027, open to relocation, hybrid or remote</dd></div>
+        </dl>
+        <div class="panel">
+          <h3>Outside of code</h3>
+          <ul class="interests"><li>AI Agentic</li><li>Travel</li><li>Watching Football</li><li>Thrift</li><li>Exploring Technology</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="toolbox" aria-labelledby="tb-title">
+      <div class="panel">
+        <h2 class="h2" id="tb-title">Toolbox</h2>
+        <div class="group"><h4>Mobile</h4><ul class="pills"><li>Flutter / Dart</li><li>Android (Kotlin)</li><li>Firebase</li></ul></div>
+        <div class="group"><h4>Backend and web</h4><ul class="pills"><li>Spring Boot / Java</li><li>Laravel / PHP</li><li>React</li><li>Python</li><li>MySQL</li></ul></div>
+        <div class="group"><h4>AI</h4><ul class="pills"><li>Ollama</li><li>LangChain4j</li><li>llama.cpp</li></ul></div>
+        <div class="group"><h4>Testing and tools</h4><ul class="pills"><li>Postman</li><li>JMeter</li><li>SonarQube</li><li>Git</li><li>Android Studio</li></ul></div>
+      </div>
+    </section>
+
+    <nav id="pager"></nav>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+  <script src="about.js"></script>
+</body>
+</html>
